@@ -1,0 +1,6 @@
+.vpd --> visual-paradigm (online Tool) --> https://online.visual-paradigm.com/de/
+.dia --> DIA (Desktop Tool) --> https://wiki.gnome.org/Apps/Dia/
+
+
+diese nutzen
+https://app.diagrams.net/
